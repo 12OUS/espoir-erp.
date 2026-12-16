@@ -1,0 +1,18 @@
+ESPOIR ERP V2 – MISE À JOUR DU SUIVI FINANCIER
+
+Cette version conserve les modules existants : Accueil, Comptabilité, Production, Ventes, Stocks, Dettes et Sauvegarde.
+
+Ajouts :
+- Classement des recettes : ventes, apports personnels, emprunts reçus, subventions reçues, autres entrées.
+- Classement des dépenses : dépenses courantes, investissements/équipements, remboursements d'emprunts.
+- Nouveau module Bilans : bilan du mois choisi et cumul depuis mars 2026, avec historique mensuel.
+- Une vente enregistrée dans le module Ventes crée automatiquement une recette correspondant au montant encaissé (et non au montant total facturé). La modification ou suppression de la vente met à jour ou retire cette recette liée.
+- Les anciennes opérations sont conservées. Les anciennes recettes non identifiables automatiquement apparaissent « Anciennes opérations à classer » et peuvent être modifiées.
+
+IMPORTANT AVANT INSTALLATION :
+1. Dans l'application actuelle, ouvrir Sauvegarde et exporter une sauvegarde JSON.
+2. Remplacer les fichiers du dépôt GitHub par ceux de cette archive (index.html, sw.js, manifest.webmanifest, icon.svg, README.md).
+3. Ne pas effacer les données du navigateur ni désinstaller l'application avant d'avoir vérifié la sauvegarde.
+4. Après publication, ouvrir le site et vérifier les données. Les données locales du navigateur/PWA ne se synchronisent pas automatiquement entre Chrome et l'application installée.
+
+Le solde cumulé correspond aux recettes enregistrées moins les dépenses enregistrées depuis mars 2026. Il ne comprend pas un éventuel solde initial antérieur.
