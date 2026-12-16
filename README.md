@@ -19,5 +19,8 @@ Application web mobile pour Espoir du Petit Homme.
 ## Important sur les données
 Cette version conserve les données dans le stockage local du navigateur de l'appareil. Les données ne sont pas automatiquement synchronisées entre plusieurs téléphones ou utilisateurs. Exporter régulièrement une sauvegarde JSON depuis l'application.
 
+## Suivi mensuel
+Le module « Bilans » présente les recettes, dépenses et soldes du mois choisi ainsi que les cumuls depuis mars 2026. Les ventes saisies dans le module Ventes génèrent automatiquement une recette correspondant au montant encaissé. Les recettes historiques non classées doivent être vérifiées et reclassées manuellement.
+
 ## Limite comptable
 Cette version est un outil de gestion interne et de suivi de trésorerie. Elle ne constitue pas encore une comptabilité complète certifiée conforme au SYSCOHADA. La reprise des opérations historiques depuis mars 2026 doit se faire à partir de justificatifs ou d'un journal validé, sans inventer de montants.
